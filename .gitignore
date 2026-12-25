@@ -1,0 +1,10 @@
+node_modules
+dist
+*.local
+.DS_Store
+.vite
+.preview
+raw-img
+shots
+qa-report.json
+qa-live-report.json
