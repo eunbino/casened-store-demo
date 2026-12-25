@@ -33,19 +33,16 @@ export default function Hero({ onShopCases }) {
             <p className="mt-4 text-sm text-ink-soft">Free shipping over ₹799 · COD available · 7-day returns</p>
           </div>
           <div className="relative order-1 aspect-[5/4] md:order-2 md:col-span-5 md:aspect-auto md:min-h-[460px]">
-            <picture>
-              <source media="(min-width: 768px)" srcSet={asset('images/hero.webp')} type="image/webp" />
-              <img
-                id="hero-img"
-                src={asset('images/hero-mobile.webp')}
-                width="800"
-                height="1000"
-                alt="A hand holding a phone in a CASENED clear case against warm linen"
-                fetchPriority="high"
-                decoding="async"
-                className="absolute inset-0 h-full w-full object-cover object-[50%_38%] md:object-[62%_50%]"
-              />
-            </picture>
+            <img
+              id="hero-img"
+              src={asset('images/hero.webp')}
+              width="1280"
+              height="720"
+              alt="A hand holding a phone in a CASENED clear case against warm linen"
+              fetchPriority="high"
+              decoding="async"
+              className="absolute inset-0 h-full w-full object-cover object-[62%_50%]"
+            />
           </div>
         </div>
       </div>

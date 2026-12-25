@@ -64,7 +64,7 @@ def scroll_through(pg):
 
 def main():
     # 1. Static assets answer 200
-    for path in ['', 'favicon.svg', 'robots.txt', 'sitemap.xml', 'images/hero.webp', 'images/hero-mobile.webp',
+    for path in ['', 'favicon.svg', 'robots.txt', 'sitemap.xml', 'images/hero.webp',
                  'images/p-clear-case-iphone16.webp', 'images/p-bundle-galaxys25ultra.webp']:
         report['responses'][path or '(page)'] = fetch_status(path)
 

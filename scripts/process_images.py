@@ -39,12 +39,6 @@ def main() -> None:
     wide.save(dst, "WEBP", quality=68, method=6)
     report.append((dst.name, dst.stat().st_size))
 
-    # Tall crop of the hero for the mobile first screen (4:5, subject on the right)
-    tall = crop_ratio(hero, 4 / 5, cx=0.6).resize((800, 1000), Image.LANCZOS)
-    dst = OUT / "hero-mobile.webp"
-    tall.save(dst, "WEBP", quality=68, method=6)
-    report.append((dst.name, dst.stat().st_size))
-
     for name, size in report:
         print(f"{name:48s} {size/1024:7.1f} KB")
 
